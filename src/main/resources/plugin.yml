@@ -1,0 +1,15 @@
+name: McelentBairdrop
+version: 0.1.0-SNAPSHOT
+main: ru.mikstudios.mcelentbairdrop.McelentBairdrop
+api-version: '1.21'
+authors: [MikStudos]
+description: GUI-managed airdrop events for Mcelent.
+commands:
+  mb:
+    description: Open the McelentBairdrop menu
+    usage: /mb
+    permission: mcelentbairdrop.admin
+permissions:
+  mcelentbairdrop.admin:
+    description: Allows management of airdrops
+    default: op
