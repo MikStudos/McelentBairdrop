@@ -60,7 +60,7 @@ public final class McelentBairdrop extends JavaPlugin implements Listener {
                 ChatColor.GOLD + s.getString("name", id),
                 "ID: " + id, "Мир: " + s.getString("world"),
                 "Задержка: " + s.getInt("delay") + " сек.",
-                "Наград: " + s.getMapList("rewards").size(),
+                "Наград: " + s.getList("rewards", List.of()).size(),
                 "Нажми: запустить/остановить", "Shift + нажми: награды", "ПКМ: удалить");
             inv.addItem(it);
         }
